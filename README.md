@@ -79,8 +79,8 @@ const firebaseConfig = {
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/RazulBR/REACT_ASSIGNMENT_B12A09.git
-cd REACT_ASSIGNMENT_B12A09
+git clone https://github.com/Reazul87/Green-Nest.git
+cd Green-Nest
 ```
 ---
 ### 2. Install dependencies
